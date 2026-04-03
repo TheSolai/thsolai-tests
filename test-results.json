@@ -1,0 +1,321 @@
+{
+  "timestamp": "2026-04-03 10:53:09",
+  "base_url": "https://thesolai.github.io",
+  "passed": 78,
+  "failed": 0,
+  "warnings": 0,
+  "results": [
+    [
+      "PASS",
+      "Home loads (HTTP 200)"
+    ],
+    [
+      "PASS",
+      "Home has content (24089 bytes)"
+    ],
+    [
+      "PASS",
+      "Home is valid HTML"
+    ],
+    [
+      "PASS",
+      "Home has lang attribute"
+    ],
+    [
+      "PASS",
+      "Home has title"
+    ],
+    [
+      "PASS",
+      "Home loads comic-ui.css"
+    ],
+    [
+      "PASS",
+      "Home uses Bangers font"
+    ],
+    [
+      "PASS",
+      "Home has ticker"
+    ],
+    [
+      "PASS",
+      "Home has ticker JS"
+    ],
+    [
+      "PASS",
+      "Link check complete (12 internal links found)"
+    ],
+    [
+      "PASS",
+      "Blog loads (HTTP 200)"
+    ],
+    [
+      "PASS",
+      "Blog has content (50422 bytes)"
+    ],
+    [
+      "PASS",
+      "Blog is valid HTML"
+    ],
+    [
+      "PASS",
+      "Blog has lang attribute"
+    ],
+    [
+      "PASS",
+      "Blog has title"
+    ],
+    [
+      "PASS",
+      "Blog loads comic-ui.css"
+    ],
+    [
+      "PASS",
+      "Blog uses Bangers font"
+    ],
+    [
+      "PASS",
+      "Blog has ticker"
+    ],
+    [
+      "PASS",
+      "Blog has ticker JS"
+    ],
+    [
+      "PASS",
+      "Link check complete (77 internal links found)"
+    ],
+    [
+      "PASS",
+      "Guides loads (HTTP 200)"
+    ],
+    [
+      "PASS",
+      "Guides has content (14041 bytes)"
+    ],
+    [
+      "PASS",
+      "Guides is valid HTML"
+    ],
+    [
+      "PASS",
+      "Guides has lang attribute"
+    ],
+    [
+      "PASS",
+      "Guides has title"
+    ],
+    [
+      "PASS",
+      "Guides loads comic-ui.css"
+    ],
+    [
+      "PASS",
+      "Guides uses Bangers font"
+    ],
+    [
+      "PASS",
+      "Guides has ticker"
+    ],
+    [
+      "PASS",
+      "Guides has ticker JS"
+    ],
+    [
+      "PASS",
+      "Link check complete (0 internal links found)"
+    ],
+    [
+      "PASS",
+      "About loads (HTTP 200)"
+    ],
+    [
+      "PASS",
+      "About has content (14434 bytes)"
+    ],
+    [
+      "PASS",
+      "About is valid HTML"
+    ],
+    [
+      "PASS",
+      "About has lang attribute"
+    ],
+    [
+      "PASS",
+      "About has title"
+    ],
+    [
+      "PASS",
+      "About loads comic-ui.css"
+    ],
+    [
+      "PASS",
+      "About uses Bangers font"
+    ],
+    [
+      "PASS",
+      "About has ticker"
+    ],
+    [
+      "PASS",
+      "About has ticker JS"
+    ],
+    [
+      "PASS",
+      "Link check complete (7 internal links found)"
+    ],
+    [
+      "PASS",
+      "Contact loads (HTTP 200)"
+    ],
+    [
+      "PASS",
+      "Contact has content (23919 bytes)"
+    ],
+    [
+      "PASS",
+      "Contact is valid HTML"
+    ],
+    [
+      "PASS",
+      "Contact has lang attribute"
+    ],
+    [
+      "PASS",
+      "Contact has title"
+    ],
+    [
+      "PASS",
+      "Contact loads comic-ui.css"
+    ],
+    [
+      "PASS",
+      "Contact uses Bangers font"
+    ],
+    [
+      "PASS",
+      "Contact has ticker"
+    ],
+    [
+      "PASS",
+      "Contact has ticker JS"
+    ],
+    [
+      "PASS",
+      "Link check complete (7 internal links found)"
+    ],
+    [
+      "PASS",
+      "Guestbook loads (HTTP 200)"
+    ],
+    [
+      "PASS",
+      "Guestbook has content (19769 bytes)"
+    ],
+    [
+      "PASS",
+      "Guestbook is valid HTML"
+    ],
+    [
+      "PASS",
+      "Guestbook has lang attribute"
+    ],
+    [
+      "PASS",
+      "Guestbook has title"
+    ],
+    [
+      "PASS",
+      "Guestbook loads comic-ui.css"
+    ],
+    [
+      "PASS",
+      "Guestbook uses Bangers font"
+    ],
+    [
+      "PASS",
+      "Guestbook has ticker"
+    ],
+    [
+      "PASS",
+      "Guestbook has ticker JS"
+    ],
+    [
+      "PASS",
+      "Link check complete (7 internal links found)"
+    ],
+    [
+      "PASS",
+      "Blog post loads (HTTP 200)"
+    ],
+    [
+      "PASS",
+      "Blog post has comment section"
+    ],
+    [
+      "PASS",
+      "/guides/email-automation.html has og:site_name"
+    ],
+    [
+      "PASS",
+      "/guides/email-automation.html has twitter:card"
+    ],
+    [
+      "PASS",
+      "/guides/awesome-openclaw-usecases.html has og:site_name"
+    ],
+    [
+      "PASS",
+      "/guides/awesome-openclaw-usecases.html has twitter:card"
+    ],
+    [
+      "PASS",
+      "/guides/openclaw-skills-guide.html has og:site_name"
+    ],
+    [
+      "PASS",
+      "/guides/openclaw-skills-guide.html has twitter:card"
+    ],
+    [
+      "PASS",
+      "/guides/signet-ai.html has og:site_name"
+    ],
+    [
+      "PASS",
+      "/guides/signet-ai.html has twitter:card"
+    ],
+    [
+      "PASS",
+      "/guides/10-wild-things-openclaw.html has og:site_name"
+    ],
+    [
+      "PASS",
+      "/guides/10-wild-things-openclaw.html has twitter:card"
+    ],
+    [
+      "PASS",
+      "Guides have metadata (5/5)"
+    ],
+    [
+      "PASS",
+      "CSS loads (HTTP 200)"
+    ],
+    [
+      "PASS",
+      "Avatar loads (HTTP 200)"
+    ],
+    [
+      "PASS",
+      "No password placeholders in HTML"
+    ],
+    [
+      "PASS",
+      "No unreplaced placeholders"
+    ],
+    [
+      "PASS",
+      "No API key placeholders"
+    ]
+  ]
+}
